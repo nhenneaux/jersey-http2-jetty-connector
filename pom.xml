@@ -6,7 +6,7 @@
 
     <groupId>com.github.nhenneaux.jersey.jetty.http2</groupId>
     <artifactId>jersey-http2-jetty</artifactId>
-    <version>1.0.22</version>
+    <version>1.0.23</version>
 
     <packaging>pom</packaging>
 
@@ -141,7 +141,7 @@
                         <configuration>
                             <rules>
                                 <requireMavenVersion>
-                                    <version>3.7.0</version>
+                                    <version>3.6.0</version>
                                 </requireMavenVersion>
                             </rules>
                         </configuration>
@@ -214,7 +214,7 @@
                             <goal>sign</goal>
                         </goals>
                         <configuration>
-                            <keyname>9847EA9FEA18A61E743BC2A9674B3FC2CB4C1871</keyname>
+                            <keyname>E81F2C1ACBF2FE3F0F6AB400D8DE67F687A7E6E7</keyname>
                             <!-- Configuration to prevent the 'Signing Prompt' or the  -->
                             <!-- 'gpg: signing failed: No such file or directory' error -->
                             <!-- See https://myshittycode.com/2017/08/07/maven-gpg-plugin-prevent-signing-prompt-or-gpg-signing-failed-no-such-file-or-directory-error/ -->
